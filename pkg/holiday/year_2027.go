@@ -3,7 +3,41 @@ package holiday
 
 // Init2027 initializes the holiday data for year 2027
 func Init2027() map[string]Day {
-	data := make(map[string]Day, 0)
+	data := make(map[string]Day, 34)
+	data["2027-01-01"] = Day{Name: "元旦", Date: "2027-01-01", IsOffDay: true}
+	data["2027-01-02"] = Day{Name: "元旦", Date: "2027-01-02", IsOffDay: true}
+	data["2027-01-03"] = Day{Name: "元旦", Date: "2027-01-03", IsOffDay: true}
+	data["2027-01-31"] = Day{Name: "春节", Date: "2027-01-31", IsOffDay: false}
+	data["2027-02-05"] = Day{Name: "春节", Date: "2027-02-05", IsOffDay: true}
+	data["2027-02-06"] = Day{Name: "春节", Date: "2027-02-06", IsOffDay: true}
+	data["2027-02-07"] = Day{Name: "春节", Date: "2027-02-07", IsOffDay: true}
+	data["2027-02-08"] = Day{Name: "春节", Date: "2027-02-08", IsOffDay: true}
+	data["2027-02-09"] = Day{Name: "春节", Date: "2027-02-09", IsOffDay: true}
+	data["2027-02-10"] = Day{Name: "春节", Date: "2027-02-10", IsOffDay: true}
+	data["2027-02-11"] = Day{Name: "春节", Date: "2027-02-11", IsOffDay: true}
+	data["2027-02-12"] = Day{Name: "春节", Date: "2027-02-12", IsOffDay: true}
+	data["2027-02-13"] = Day{Name: "春节", Date: "2027-02-13", IsOffDay: true}
+	data["2027-02-14"] = Day{Name: "春节", Date: "2027-02-14", IsOffDay: false}
+	data["2027-04-03"] = Day{Name: "清明节", Date: "2027-04-03", IsOffDay: true}
+	data["2027-04-04"] = Day{Name: "清明节", Date: "2027-04-04", IsOffDay: true}
+	data["2027-04-05"] = Day{Name: "清明节", Date: "2027-04-05", IsOffDay: true}
+	data["2027-05-01"] = Day{Name: "劳动节", Date: "2027-05-01", IsOffDay: true}
+	data["2027-05-02"] = Day{Name: "劳动节", Date: "2027-05-02", IsOffDay: true}
+	data["2027-05-03"] = Day{Name: "劳动节", Date: "2027-05-03", IsOffDay: true}
+	data["2027-05-04"] = Day{Name: "劳动节", Date: "2027-05-04", IsOffDay: true}
+	data["2027-05-05"] = Day{Name: "劳动节", Date: "2027-05-05", IsOffDay: true}
+	data["2027-05-08"] = Day{Name: "劳动节", Date: "2027-05-08", IsOffDay: false}
+	data["2027-06-09"] = Day{Name: "端午节", Date: "2027-06-09", IsOffDay: true}
+	data["2027-09-15"] = Day{Name: "中秋节", Date: "2027-09-15", IsOffDay: true}
+	data["2027-09-26"] = Day{Name: "国庆节", Date: "2027-09-26", IsOffDay: false}
+	data["2027-10-01"] = Day{Name: "国庆节", Date: "2027-10-01", IsOffDay: true}
+	data["2027-10-02"] = Day{Name: "国庆节", Date: "2027-10-02", IsOffDay: true}
+	data["2027-10-03"] = Day{Name: "国庆节", Date: "2027-10-03", IsOffDay: true}
+	data["2027-10-04"] = Day{Name: "国庆节", Date: "2027-10-04", IsOffDay: true}
+	data["2027-10-05"] = Day{Name: "国庆节", Date: "2027-10-05", IsOffDay: true}
+	data["2027-10-06"] = Day{Name: "国庆节", Date: "2027-10-06", IsOffDay: true}
+	data["2027-10-07"] = Day{Name: "国庆节", Date: "2027-10-07", IsOffDay: true}
+	data["2027-10-09"] = Day{Name: "国庆节", Date: "2027-10-09", IsOffDay: false}
 	return data
 }
 
